@@ -1,72 +1,131 @@
-<h1 align="center">Hey 👋 What's Up?</h1>
-<h3 align="center">I'm Vijaya Nivas M, a Full-Stack Development Aspirant from Sivakasi, India.</h3>
 
-<hr>
+# Hey 👋 What's Up?
+
+### I'm Vijaya Nivas M, a Full-Stack Development Aspirant from Sivakasi, India.
+
+---
 
 ## About Me
-I'm a dedicated and goal-oriented full-stack development aspirant, passionate about building innovative projects and continuously expanding my skill set. I have a sound academic foundation and a strong drive to contribute to professional achievements in software development.
 
-- 🔭 I'm a Web Development Intern at Dot Com Infoway.
-- 🌱 I'm currently improving my skills in web and AI development, alongside mastering **Java (OOP & Data Structures)**.
+I'm a dedicated and goal-oriented full-stack development aspirant, passionate about building practical applications and continuously improving my technical skills. I enjoy working with Python, web development, databases, and exploring AI technologies.
+
+- 🌱 Currently improving my skills in **Python, Full-Stack Development, Data Structures, and AI Development**.
+- 💻 Interested in developing useful applications and solving real-world problems through programming.
 - ⚡ In my free time, I enjoy gaming and listening to podcasts.
 
-<hr>
+---
 
 ## Technical Skills
-<p align="left">
-  <!-- Languages, Frontend & Backend -->
-  <img src="https://skillicons.dev/icons?i=java,py,html,css,js,ts,react,nodejs,express" />
-  <br><br>
-  <!-- Databases, Cloud, Devops & Tools -->
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,terraform,linux,git,github,postman,vscode" />
-</p>
 
-<hr>
+### Programming & Web Development
+
+![Programming Skills](https://skillicons.dev/icons?i=python,html,css,js,react,angular)
+
+### Backend, Database & Development Tools
+
+![Backend and Tools](https://skillicons.dev/icons?i=fastapi,mysql,git,github,vscode)
+
+**Data Structures:** Stack, Queue, Deque, Singly Linked List, Doubly Linked List, Trees (Basic), Graphs (Basic).
+
+**Core Concepts:** Object-Oriented Programming, File Handling, Exception Handling, CRUD Operations.
+
+**Backend Technologies:** FastAPI, Uvicorn, Pydantic, Jinja2, PyMySQL.
+
+**AI Concepts:** Agentic AI, LLM Integration, AI-Assisted Development.
+
+---
 
 ## Highlight Projects
 
-**AI Documentation Generator 🚀**
-- Built an AI-powered developer tool with a React/TypeScript frontend and a Python backend to automatically scan and generate comprehensive documentation for complex multi-file codebases.
-- Implemented directory scanning and multi-file context synthesis for cohesive project overviews, filtering out ignored paths for optimal performance.
+### 1. Hospital Doctor Management System 🏥
 
-**SafeGuard: Privacy-First Cyberbullying Detector 🛡️**
-- Developed a cross-platform mobile application using React Native and Expo acting as a secure "communication sandbox" to combat online harassment.
-- Integrated a Hybrid AI Detection System, combining a private on-device keyword-matching engine with the OpenAI Moderation API for advanced, nuanced content analysis.
+- Developed a full-stack web application using FastAPI and MySQL to manage doctor registration, profiles, consultation fees, and availability.
+- Created doctor registration forms with HTML5 and Pydantic validation to check user inputs.
+- Built a responsive doctor directory using Jinja2 templates with options to view and update doctor details.
+- Implemented safe record deletion and parameterized SQL queries using PyMySQL for secure database operations.
 
-**CampusLend: Trust-Based P2P Sharing Platform 🤝**
-- Collaborated on a full-stack web application using React, Tailwind CSS, Node.js, and MongoDB to foster a sustainable sharing economy within university campuses.
-- Engineered real-time communication and notification features using Socket.IO and Firebase, and integrated a dynamic user trust scoring system.
+**Technologies:** Python, FastAPI, MySQL, PyMySQL, HTML5, Pydantic, Jinja2, Uvicorn.
 
-**Highly Available 2-Tier AWS Architecture via Terraform ☁️**
-- Automated cloud infrastructure provisioning from manual "ClickOps" to a fully version-controlled Infrastructure as Code (IaC) pipeline using Terraform.
-- Designed a fault-tolerant architecture utilizing a custom VPC, Application Load Balancers (ALB), Auto Scaling Groups (ASG), and strict Security Group chaining across multiple Availability Zones.
+---
 
-**Permit to Work (PTW) Module - Opmaint 🏗️**
-- Engineered a production-ready, mobile-first safety authorization full-stack application using React, Node.js, Express, and PostgreSQL.
-- Designed a scalable relational database schema and implemented strict ACID transactions to securely manage specialized field technician safety permits without risking orphaned records.
+### 2. Library Management System 📚
 
-<hr>
+- Developed a menu-driven Python application to manage library books, book details, and available stock using MySQL.
+- Added options to insert new books, search by Book ID, view records, and update book information.
+- Implemented book deletion with confirmation and stock updates to maintain accurate library records.
+- Used Python OOP, input validation, and exception handling to organize database operations and manage errors.
 
-## Stats and Trophies
+**Technologies:** Python, OOP, MySQL, PyMySQL.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vijayanivas-M&theme=dracula&hide_border=true&stroke=0000&background=0D1117" alt="GitHub Streak" />
-</p>
+---
 
-<p align="center">
-  <!-- Ensure your GitHub Action for the Snake animation is running on the 'output' branch -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vijayanivas-M/Vijayanivas-M/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vijayanivas-M/Vijayanivas-M/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Vijayanivas-M/Vijayanivas-M/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
+### 3. STRIDEX – Men's Footwear E-Commerce Store 👟
 
-<hr>
+- Developed a full-stack men's footwear shopping website using Flask, MySQL, HTML5, CSS3, and JavaScript.
+- Added product search, category and size filters, price sorting, product quick view, and shopping cart features.
+- Implemented user authentication and checkout with password hashing, coupon validation, server-side price verification, and stock management.
+- Used MySQL transactions for order processing and AI tools for code suggestions, debugging, and feature improvements.
 
-## Let's Connect!
-<p align="left">
-  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://linkedin.com/in/your-linkedin-username"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.codechef.com/users/your-codechef-username"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-</p>
+**Technologies:** Python, Flask, MySQL, HTML5, CSS3, JavaScript.
+
+---
+
+### 4. AI Documentation Generator 🚀
+
+- Built an AI-powered developer tool with a React/TypeScript frontend and a Python backend to automatically scan and generate documentation for multi-file codebases.
+- Implemented directory scanning and multi-file context synthesis to generate cohesive project documentation.
+- Added filtering for ignored directories and files to improve scanning efficiency.
+
+**Technologies:** React, TypeScript, Python.
+
+---
+
+### 5. SafeGuard – Privacy-First Cyberbullying Detector 🛡️
+
+- Developed a cross-platform mobile application using React Native and Expo to help identify potentially harmful messages.
+- Integrated a hybrid AI detection system combining on-device keyword matching with the OpenAI Moderation API.
+- Focused on privacy-conscious content analysis and user safety.
+
+**Technologies:** React Native, Expo, JavaScript, OpenAI Moderation API.
+
+---
+
+### 6. CampusLend – Trust-Based P2P Sharing Platform 🤝
+
+- Collaborated on a full-stack web application designed to help university students lend and share items.
+- Implemented real-time communication and notification features.
+- Integrated a user trust scoring system to support safer peer-to-peer sharing.
+
+**Technologies:** React, Tailwind CSS, Node.js, MongoDB, Socket.IO, Firebase.
+
+---
+
+### 7. Highly Available 2-Tier AWS Architecture via Terraform ☁️
+
+- Automated cloud infrastructure provisioning using Terraform and Infrastructure as Code (IaC).
+- Designed a cloud architecture using a custom VPC, Application Load Balancer, and Auto Scaling Groups.
+- Configured security groups and multiple Availability Zones for improved infrastructure reliability.
+
+**Technologies:** AWS, Terraform, VPC, EC2, RDS, MySQL.
+
+---
+
+### 8. Permit to Work (PTW) Module – Opmaint 🏗️
+
+- Developed a mobile-first safety authorization application for field technicians to manage specialized work permits.
+- Designed a relational database schema using PostgreSQL.
+- Implemented ACID transactions to maintain data consistency during permit operations.
+
+**Technologies:** React, Node.js, Express.js, PostgreSQL.
+
+---
+
+## Connect With Me
+
+- **GitHub:** [Vijaya Nivas M](https://github.com/Vijayanivas-M)
+- **LinkedIn:** [Vijaya Nivas M](https://www.linkedin.com/in/vijaya-nivas-m-b20778268)
+- **Email:** vijayanivassvks@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
